@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "brand": "Hydro Flask",
+    "volume": 1000,
+    "material": "Stainless Steel",
+    "isReusable": true,
+    "price": 39.95,
+    "weight": 400,
+    "usableYears": 10,
+    "canUseForHot": true,
+    "canUseForCold": true,
+    "imageUrl": "https://images.hydroflask.com/is/image/hydroflask/32oz-wide-mouth?fmt=png-alpha"
+  },
+  {
+    "id": 2,
+    "brand": "Nalgene",
+    "volume": 1000,
+    "material": "Plastic",
+    "isReusable": true,
+    "price": 12.99,
+    "weight": 180,
+    "usableYears": 5,
+    "canUseForHot": false,
+    "canUseForCold": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0934/4408/products/nalgene-wide-mouth-32oz-spring-green_800x.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Aquafina",
+    "volume": 500,
+    "material": "Plastic",
+    "isReusable": false,
+    "price": 1.25,
+    "weight": 25,
+    "usableYears": 0.1,
+    "canUseForHot": false,
+    "canUseForCold": true,
+    "imageUrl": "https://m.media-amazon.com/images/I/61aTxGaZyoL.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "CamelBak",
+    "volume": 750,
+    "material": "Tritan Plastic",
+    "isReusable": true,
+    "price": 15.49,
+    "weight": 200,
+    "usableYears": 4,
+    "canUseForHot": false,
+    "canUseForCold": true,
+    "imageUrl": "https://cdn11.bigcommerce.com/s-yzgoj/images/stencil/1280x1280/products/3867/5398/camelbak-chute-mag-bottle__39552.1578436304.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Fiji Water",
+    "volume": 500,
+    "material": "Plastic",
+    "isReusable": false,
+    "price": 1.99,
+    "weight": 30,
+    "usableYears": 0.1,
+    "canUseForHot": false,
+    "canUseForCold": true,
+    "imageUrl": "https://m.media-amazon.com/images/I/71zG4R8+f4L._SX679_.jpg"
+  }
+]
